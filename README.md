@@ -1,4 +1,4 @@
-# Hey Maddy 💌
+# MADDY! 💌
 
 I made you a tiny React birthday card bc Tech Girl Tuesday gang4lyfe.
 
