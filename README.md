@@ -4,7 +4,7 @@ I made you a tiny React birthday card bc Tech Girl Tuesday gang4lyfe.
 
 ## How to see it
 
-Clone this repo to ur mac
+Clone this repo to ur mac (or download it idk however u prefer)
 
 Run dis after opening the folder:
 
