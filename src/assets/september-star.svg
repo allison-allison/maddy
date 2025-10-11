@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>September star</title>
+  <defs>
+    <linearGradient id="september-glow" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2A365"/>
+      <stop offset="1" stop-color="#FFBB00"/>
+    </linearGradient>
+  </defs>
+  <path d="M31.9997 6L38.879 24.6986L58.2547 24.6986L42.5782 36.6027L48.7648 55.3014L31.9997 43.3973L15.2346 55.3014L21.4212 36.6027L5.74463 24.6986L25.1203 24.6986L31.9997 6Z" fill="url(#september-glow)"/>
+</svg>
